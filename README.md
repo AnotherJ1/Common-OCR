@@ -61,10 +61,16 @@ npm start
 ```bash
 curl -X POST http://localhost:7000/admin/init
 ```
+![初始化](img/1.初始化.png)
 
 ### 4. 配置凭证
 
 在管理面板的"平台配置"中，点击对应平台的"配置凭证"，填入对应的 Key 并保存。
+![配置凭证](img/2.配置凭证.png)
+
+### 5. OCR测试
+
+![OCR测试](img/3.使用OCR识别.png)
 
 ## API 接口文档
 
@@ -202,7 +208,10 @@ curl -X POST http://localhost:7000/v1/ocr/pdf \
 PORT=7000              # 服务端口，默认 7000
 STORE_MODE=json        # 存储模式：json（默认）或 access
 ACCESS_DB_PATH=...     # Access 数据库路径（仅 access 模式）
+MASTER_KEY=...         # 凭证加密主密钥（必填）
 ```
+
+> **注意**：数据文件 `services/ocr-app/data/common-ocr.json` 包含平台凭证等敏感信息，已通过 `.gitignore` 排除。首次使用请参考 `services/ocr-app/data/common-ocr.example.json` 模板，或直接通过管理界面初始化。
 
 ## 项目结构
 
@@ -212,6 +221,7 @@ services/ocr-app/         # 后端服务
   src/adapters/           #   OCR 平台适配器（百度、腾讯、阿里云等）
   src/store.ts            #   数据持久层（JSON / Access）
   src/index.ts            #   Fastify 服务入口
+  data/                   #   运行时数据（凭证等，不提交到仓库）
 services/web-frontend/    # React 前端（Vite 构建）
 deploy/                   # Prometheus + Grafana 监控配置
 ```

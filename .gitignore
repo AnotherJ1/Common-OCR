@@ -12,5 +12,5 @@ pnpm-debug.log*
 .vscode/
 .claude/
 .trae/
-data/common-ocr.json
-data/common-ocr.accdb
+**/data/common-ocr.json
+**/data/common-ocr.accdb
