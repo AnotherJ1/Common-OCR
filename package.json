@@ -1,0 +1,14 @@
+{
+  "name": "common-ocr",
+  "private": true,
+  "scripts": {
+    "bootstrap": "npm install --prefix packages/shared && npm install --prefix services/ocr-app && npm install --prefix services/web-frontend",
+    "build": "npm run build --prefix packages/shared && npm run build --prefix services/web-frontend && npm run build --prefix services/ocr-app",
+    "dev": "npm run dev --prefix services/ocr-app",
+    "start": "npm run start --prefix services/ocr-app"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.2",
+    "typescript": "^5.6.3"
+  }
+}

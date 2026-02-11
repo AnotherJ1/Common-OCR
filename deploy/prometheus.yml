@@ -1,0 +1,21 @@
+global:
+  scrape_interval: 5s
+
+scrape_configs:
+  - job_name: api-gateway
+    metrics_path: /metrics
+    static_configs:
+      - targets: ["host.docker.internal:7000"]
+  - job_name: scheduler-engine
+    metrics_path: /metrics
+    static_configs:
+      - targets: ["host.docker.internal:7030"]
+  - job_name: config-center
+    metrics_path: /metrics
+    static_configs:
+      - targets: ["host.docker.internal:7020"]
+  - job_name: access-db
+    metrics_path: /metrics
+    static_configs:
+      - targets: ["host.docker.internal:7010"]
+

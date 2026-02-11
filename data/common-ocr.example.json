@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "systemConfig": {
+    "configVersion": 0,
+    "createdAt": "",
+    "updatedAt": ""
+  },
+  "nextIds": {
+    "platformId": 1,
+    "apiKeyId": 1,
+    "usageCounterId": 1,
+    "usageLogId": 1
+  },
+  "platforms": [],
+  "credentials": [],
+  "apiKeys": [],
+  "quotaPolicies": [],
+  "usageCounters": [],
+  "usageLog": [],
+  "jobs": []
+}

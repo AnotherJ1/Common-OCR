@@ -1,0 +1,375 @@
+{
+  "schemaVersion": 1,
+  "systemConfig": {
+    "configVersion": 9,
+    "createdAt": "2026-02-03T06:45:17.039Z",
+    "updatedAt": "2026-02-11T03:46:26.047Z"
+  },
+  "nextIds": {
+    "platformId": 9,
+    "apiKeyId": 1,
+    "usageCounterId": 8,
+    "usageLogId": 16
+  },
+  "platforms": [
+    {
+      "id": 1,
+      "provider_code": "baidu",
+      "name": "百度智能云 OCR",
+      "enabled": true,
+      "priority": 1,
+      "weight": 100,
+      "timeout_ms": 10000,
+      "created_at": "2026-02-03T08:52:25.414Z",
+      "updated_at": "2026-02-03T08:52:25.414Z"
+    },
+    {
+      "id": 2,
+      "provider_code": "tencent",
+      "name": "腾讯云 OCR",
+      "enabled": true,
+      "priority": 2,
+      "weight": 100,
+      "timeout_ms": 10000,
+      "created_at": "2026-02-03T08:52:25.414Z",
+      "updated_at": "2026-02-03T08:52:25.414Z"
+    },
+    {
+      "id": 3,
+      "provider_code": "azure",
+      "name": "Azure AI Vision",
+      "enabled": true,
+      "priority": 3,
+      "weight": 100,
+      "timeout_ms": 10000,
+      "created_at": "2026-02-03T08:52:25.414Z",
+      "updated_at": "2026-02-03T08:52:25.414Z"
+    },
+    {
+      "id": 4,
+      "provider_code": "ocrspace",
+      "name": "OCR.space",
+      "enabled": true,
+      "priority": 4,
+      "weight": 100,
+      "timeout_ms": 10000,
+      "created_at": "2026-02-03T08:52:25.414Z",
+      "updated_at": "2026-02-03T08:52:25.414Z"
+    },
+    {
+      "id": 5,
+      "provider_code": "aliyun",
+      "name": "阿里云 OCR",
+      "enabled": true,
+      "priority": 5,
+      "weight": 100,
+      "timeout_ms": 10000,
+      "created_at": "2026-02-11T03:22:28.659Z",
+      "updated_at": "2026-02-11T03:22:28.659Z"
+    },
+    {
+      "id": 6,
+      "provider_code": "huawei",
+      "name": "华为云 OCR",
+      "enabled": true,
+      "priority": 6,
+      "weight": 100,
+      "timeout_ms": 10000,
+      "created_at": "2026-02-11T03:22:28.659Z",
+      "updated_at": "2026-02-11T03:22:28.659Z"
+    },
+    {
+      "id": 7,
+      "provider_code": "jdcloud",
+      "name": "京东云 OCR",
+      "enabled": true,
+      "priority": 7,
+      "weight": 100,
+      "timeout_ms": 10000,
+      "created_at": "2026-02-11T03:22:28.659Z",
+      "updated_at": "2026-02-11T03:22:28.659Z"
+    },
+    {
+      "id": 8,
+      "provider_code": "aws_textract",
+      "name": "AWS Textract",
+      "enabled": true,
+      "priority": 8,
+      "weight": 100,
+      "timeout_ms": 10000,
+      "created_at": "2026-02-11T03:22:28.659Z",
+      "updated_at": "2026-02-11T03:22:28.659Z"
+    }
+  ],
+  "credentials": [
+    {
+      "id": 1,
+      "platform_id": 2,
+      "enc_json": "eyJhcGlLZXkiOiIxMzEwNjQ3MDQ5Iiwic2VjcmV0S2V5IjoiQUtJRGtPckFKSTZpN09WUkVyWTVpQ1dodDIxblBzQUlIM2J2In0=",
+      "updated_at": "2026-02-03T08:53:16.970Z"
+    },
+    {
+      "id": 2,
+      "platform_id": 2,
+      "enc_json": "eyJzZWNyZXRJZCI6IjEzMTA2NDcwNDkiLCJzZWNyZXRLZXkiOiJBS0lEa09yQUpJNmk3T1ZSRXJZNWlDV2h0MjFuUHNBSUgzYnYifQ==",
+      "updated_at": "2026-02-03T09:02:31.776Z"
+    },
+    {
+      "id": 3,
+      "platform_id": 2,
+      "enc_json": "eyJzZWNyZXRJZCI6IjEzMTA2NDcwNDkiLCJzZWNyZXRLZXkiOiJBS0lEa09yQUpJNmk3T1ZSRXJZNWlDV2h0MjFuUHNBSUgzYnYifQ==",
+      "updated_at": "2026-02-03T09:08:33.480Z"
+    },
+    {
+      "id": 4,
+      "platform_id": 2,
+      "enc_json": "eyJzZWNyZXRJZCI6IkFLSURzcmZIZnFzUjN3Z0psQU1LNmYxOTVvUG14MkpRTDV0QyIsInNlY3JldEtleSI6IkVHNWk3SkgzZEJjM0lLOW5FU2VNeFByRVNWWGN5T2V5In0=",
+      "updated_at": "2026-02-03T10:10:30.884Z"
+    },
+    {
+      "id": 5,
+      "platform_id": 2,
+      "enc_json": "eyJzZWNyZXRJZCI6IiIsInNlY3JldEtleSI6IiJ9",
+      "updated_at": "2026-02-11T03:22:40.053Z"
+    },
+    {
+      "id": 6,
+      "platform_id": 1,
+      "enc_json": "eyJhcGlLZXkiOiJHeVlhRUZXM01HUjJqWTZCTFJiYld6bVIiLCJzZWNyZXRLZXkiOiJrSUs2a0M5VVJGN2x3cHlOeWpZR2xCNkd1RWpkZ0Q5SyJ9",
+      "updated_at": "2026-02-11T03:44:52.762Z"
+    },
+    {
+      "id": 7,
+      "platform_id": 1,
+      "enc_json": "eyJhcGlLZXkiOiIiLCJzZWNyZXRLZXkiOiIifQ==",
+      "updated_at": "2026-02-11T03:46:26.047Z"
+    }
+  ],
+  "apiKeys": [],
+  "quotaPolicies": [],
+  "usageCounters": [
+    {
+      "id": 1,
+      "provider_code": "tencent",
+      "capability": "general_text",
+      "period_type": "daily",
+      "period_key": "2026-02-03",
+      "used_count": 2,
+      "updated_at": "2026-02-03T10:16:19.535Z"
+    },
+    {
+      "id": 2,
+      "provider_code": "tencent",
+      "capability": "general_text",
+      "period_type": "monthly",
+      "period_key": "2026-02",
+      "used_count": 3,
+      "updated_at": "2026-02-11T03:12:07.432Z"
+    },
+    {
+      "id": 3,
+      "provider_code": "tencent",
+      "capability": "general_text",
+      "period_type": "total",
+      "period_key": "all",
+      "used_count": 3,
+      "updated_at": "2026-02-11T03:12:07.432Z"
+    },
+    {
+      "id": 4,
+      "provider_code": "tencent",
+      "capability": "general_text",
+      "period_type": "daily",
+      "period_key": "2026-02-11",
+      "used_count": 1,
+      "updated_at": "2026-02-11T03:12:07.431Z"
+    },
+    {
+      "id": 5,
+      "provider_code": "baidu",
+      "capability": "general_text",
+      "period_type": "daily",
+      "period_key": "2026-02-11",
+      "used_count": 4,
+      "updated_at": "2026-02-11T03:45:37.998Z"
+    },
+    {
+      "id": 6,
+      "provider_code": "baidu",
+      "capability": "general_text",
+      "period_type": "monthly",
+      "period_key": "2026-02",
+      "used_count": 4,
+      "updated_at": "2026-02-11T03:45:37.999Z"
+    },
+    {
+      "id": 7,
+      "provider_code": "baidu",
+      "capability": "general_text",
+      "period_type": "total",
+      "period_key": "all",
+      "used_count": 4,
+      "updated_at": "2026-02-11T03:45:37.999Z"
+    }
+  ],
+  "usageLog": [
+    {
+      "id": 1,
+      "requestId": "faca4b5f-9c87-4fe2-b6a9-0906c5bfc902",
+      "providerCode": "tencent",
+      "capability": "general_text",
+      "success": false,
+      "errorCode": "AUTH_FAILED",
+      "errorMessage": "Missing Tencent secretId, secretKey or region",
+      "created_at": "2026-02-03T08:53:42.290Z"
+    },
+    {
+      "id": 2,
+      "requestId": "dcaf6f27-b63b-4634-b627-397635c6f3c9",
+      "providerCode": "tencent",
+      "capability": "general_text",
+      "success": false,
+      "errorCode": "AUTH_FAILED",
+      "errorMessage": "Missing Tencent secretId, secretKey or region",
+      "created_at": "2026-02-03T09:02:40.517Z"
+    },
+    {
+      "id": 3,
+      "requestId": "700ec00e-4e54-4522-8342-946c8a45b4cc",
+      "providerCode": "tencent",
+      "capability": "general_text",
+      "success": false,
+      "errorCode": "AUTH_FAILED",
+      "errorMessage": "Missing Tencent secretId, secretKey or region",
+      "created_at": "2026-02-03T09:02:51.615Z"
+    },
+    {
+      "id": 4,
+      "requestId": "8bf11e44-1126-44b2-a190-48fdf9de26f2",
+      "providerCode": "tencent",
+      "capability": "general_text",
+      "success": false,
+      "errorCode": "AUTH_FAILED",
+      "errorMessage": "The SecretId is not found, please ensure that your SecretId is correct.",
+      "created_at": "2026-02-03T09:08:09.153Z"
+    },
+    {
+      "id": 5,
+      "requestId": "33323a39-2b31-4a15-91e5-eb821a6509fd",
+      "providerCode": "tencent",
+      "capability": "general_text",
+      "success": false,
+      "errorCode": "AUTH_FAILED",
+      "errorMessage": "The SecretId is not found, please ensure that your SecretId is correct.",
+      "created_at": "2026-02-03T09:09:13.107Z"
+    },
+    {
+      "id": 6,
+      "requestId": "939a9d10-7aea-4f83-82b5-b55c3b8aa524",
+      "providerCode": "tencent",
+      "capability": "general_text",
+      "success": false,
+      "errorCode": "AUTH_FAILED",
+      "errorMessage": "The SecretId is not found, please ensure that your SecretId is correct.",
+      "created_at": "2026-02-03T09:13:17.432Z"
+    },
+    {
+      "id": 7,
+      "requestId": "714bbc6e-447d-423c-b0aa-24d06a7a37c0",
+      "providerCode": "tencent",
+      "capability": "general_text",
+      "success": false,
+      "errorCode": "AUTH_FAILED",
+      "errorMessage": "The SecretId is not found, please ensure that your SecretId is correct.",
+      "created_at": "2026-02-03T09:37:01.409Z"
+    },
+    {
+      "id": 8,
+      "requestId": "60492436-2e48-4b31-b6cf-0184a15a8eea",
+      "providerCode": "tencent",
+      "capability": "general_text",
+      "success": false,
+      "errorCode": "AUTH_FAILED",
+      "errorMessage": "The SecretId is not found, please ensure that your SecretId is correct.",
+      "created_at": "2026-02-03T09:49:53.151Z"
+    },
+    {
+      "id": 9,
+      "requestId": "947b2945-8fb3-44a4-b6fe-0753c7cdd21c",
+      "providerCode": "tencent",
+      "capability": "general_text",
+      "success": true,
+      "latencyMs": 675,
+      "quotaUnit": "image",
+      "quotaUsed": 1,
+      "created_at": "2026-02-03T10:10:36.555Z"
+    },
+    {
+      "id": 10,
+      "requestId": "82e93774-495f-434f-a763-1d88eb5812db",
+      "providerCode": "tencent",
+      "capability": "general_text",
+      "success": true,
+      "latencyMs": 697,
+      "quotaUnit": "image",
+      "quotaUsed": 1,
+      "created_at": "2026-02-03T10:16:19.534Z"
+    },
+    {
+      "id": 11,
+      "requestId": "b152a95b-ef55-4a83-b41f-5b4b5102f06e",
+      "providerCode": "tencent",
+      "capability": "general_text",
+      "success": true,
+      "latencyMs": 722,
+      "quotaUnit": "image",
+      "quotaUsed": 1,
+      "created_at": "2026-02-11T03:12:07.429Z"
+    },
+    {
+      "id": 12,
+      "requestId": "e79dc2c3-8e7b-4501-bd97-54476cbe2a5d",
+      "providerCode": "baidu",
+      "capability": "general_text",
+      "success": true,
+      "latencyMs": 767,
+      "quotaUnit": "image",
+      "quotaUsed": 1,
+      "created_at": "2026-02-11T03:45:03.347Z"
+    },
+    {
+      "id": 13,
+      "requestId": "1e13ebe2-a4c7-47e1-9221-8b56bef3d854",
+      "providerCode": "baidu",
+      "capability": "general_text",
+      "success": true,
+      "latencyMs": 613,
+      "quotaUnit": "image",
+      "quotaUsed": 1,
+      "created_at": "2026-02-11T03:45:14.632Z"
+    },
+    {
+      "id": 14,
+      "requestId": "2bba702d-b660-4807-87ed-2f8c387379de",
+      "providerCode": "baidu",
+      "capability": "general_text",
+      "success": true,
+      "latencyMs": 495,
+      "quotaUnit": "image",
+      "quotaUsed": 1,
+      "created_at": "2026-02-11T03:45:31.841Z"
+    },
+    {
+      "id": 15,
+      "requestId": "e3eac98d-ebd3-4466-ae4f-31774d23c059",
+      "providerCode": "baidu",
+      "capability": "general_text",
+      "success": true,
+      "latencyMs": 537,
+      "quotaUnit": "image",
+      "quotaUsed": 1,
+      "created_at": "2026-02-11T03:45:37.996Z"
+    }
+  ],
+  "jobs": []
+}

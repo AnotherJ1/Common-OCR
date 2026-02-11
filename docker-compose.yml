@@ -1,0 +1,14 @@
+services:
+  prometheus:
+    image: prom/prometheus:v2.55.1
+    ports:
+      - "9090:9090"
+    volumes:
+      - "./deploy/prometheus.yml:/etc/prometheus/prometheus.yml:ro"
+  grafana:
+    image: grafana/grafana:11.3.0
+    ports:
+      - "3000:3000"
+    volumes:
+      - "./deploy/grafana/provisioning:/etc/grafana/provisioning"
+      - "./deploy/grafana/dashboards:/etc/grafana/dashboards:ro"
